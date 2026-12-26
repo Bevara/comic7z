@@ -1,6 +1,6 @@
 {
     "name": "comic7z",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Comic book demultiplexer (CB7)",
     "filters": [
         "comic7z"
