@@ -1,0 +1,42 @@
+{
+    "name": "comic7z",
+    "version": "1.0.0",
+    "description": "Comic book demultiplexer (CB7)",
+    "filters": [
+        "comic7z"
+    ],
+    "help": "This filter opens comic books in 7z archives and outputs a page, the first by default, as it is stored, for the decoder of its picture format (JPEG, PNG, WebP, GIF...).",
+    "arguments": {
+        "item": {
+            "type": "uint",
+            "min": 1,
+            "filters": [
+                "comic7z"
+            ],
+            "help": "the page to show, from 1"
+        }
+    },
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/comic7z",
+    "filter_source": {
+        "comic7z": "dmx_comic.c"
+    },
+    "extension": {
+        "cb7": "image"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "7z is an open format. The pictures are decoded by other filters",
+        "checked": "2026-12-26"
+    }
+}
